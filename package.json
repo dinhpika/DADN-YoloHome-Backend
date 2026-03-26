@@ -1,0 +1,32 @@
+{
+  "name": "dadn-yolohome-backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+  "start": "node src/index.js",
+  "dev": "nodemon src/index.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dinhpika/DADN-YoloHome-Backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dinhpika/DADN-YoloHome-Backend/issues"
+  },
+  "homepage": "https://github.com/dinhpika/DADN-YoloHome-Backend#readme",
+  "dependencies": {
+    "@prisma/client": "^7.5.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mqtt": "^5.15.1",
+    "prisma": "^7.5.0"
+  }
+}
